@@ -1,3 +1,3 @@
-### Welcome to the AidLearning-FrameWork wiki!**Android+Linux + AI allin1 . **
+### Welcome to the AidLearning-FrameWork wiki! **Android+Linux + AI allin1** .
 AidLearning is a Linux system with GUI running on Android  for AI programming. When it is installed, your Android owned a Linux system which can run AI program use python. Now we support Caffe, Tensorflow, Mxnet, ncnn, Keras, cv2, Git/SSH powerfully. we created  an AI coding develop tool named Aid_code. It can provide you a visual AI programming experience by using Python from zero on our framework!the Aid_code can run python online and show the euro or logs. Android+Linux + AI 3in1 . 
 ![screen](https://github.com/aidlearning/AidLearning-FrameWork/raw/master/Screenshot_10.jpg)
